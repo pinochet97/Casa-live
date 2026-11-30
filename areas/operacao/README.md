@@ -14,6 +14,9 @@
 - Passo a passo de uso para a Duda: `areas/operacao/planilhas-passo-a-passo.md` e, no Drive, o Doc [Planilhas da Operação: passo a passo](https://docs.google.com/document/d/1U9rPaF7VP8Xg5LQNT5NjiNHf8CeRTkjeq5HBcvS2Bbw/edit) (pasta 03 Operação). Ao mudar o .md, atualizar o Doc.
 - Regras técnicas (colunas "(auto)", alertas de conflito, nota para automações): `docs/20-operacao-live.md`, seção 9.
 
+## Especialista TikTok Shop
+Tudo que envolver TikTok (roteiro de live, ficha e falas de produto, vídeo curto, diagnóstico de live, relatório D+1, compliance) segue a skill `.claude/skills/tiktok-shop/SKILL.md` e as referências dela. Depois de cada live registrada, o aprendizado com números vai para `.claude/skills/tiktok-shop/referencias/aprendizados.md`.
+
 ## Como usar esta sessão
 - "Montar agenda de <marca> para <mês>" → o Claude preenche as linhas na Agenda e confere os alertas.
 - "Ficha do produto <X>" → envie as fotos e informações e o Claude monta o rascunho para o cliente aprovar.
