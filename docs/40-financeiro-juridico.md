@@ -53,21 +53,26 @@ O CNPJ está só com o Felipe, então o acordo protege os dois. Ele precisa defi
 - **Cobrança:** Pix/boleto com vencimento no dia 5, via plataforma com emissão de NFS-e integrada (ex.: Asaas). [A VERIFICAR: tarifas]
 
 ## 5. Planilha financeira (abas)
-Planilha **"Casa Live — Financeiro"** (Drive, pasta 05): ID `1CVGQsrUnb3zHe6a_VcUQhhQPGH2YpUlXK6iVwyhwssA`.
+Planilha **"Casa Live — Financeiro"** (Drive, pasta 05): ID `1CVGQsrUnb3zHe6a_VcUQhhQPGH2YpUlXK6iVwyhwssA`. Estrutura revista em 30/11/2026 para seguir a estrutura comercial (`docs/11`).
 Convenções: texto azul = campo para digitar; texto preto = fórmula (não digitar por cima); fundo amarelo = depende de decisão. Datas em DD/MM/AAAA, valores com vírgula nos centavos. Planilha em português (pt_BR): nas fórmulas, o separador é `;`.
 
 | Aba | Conteúdo |
 |---|---|
 | Leia-me | Legenda, descrição das abas e regras de preenchimento |
-| Custos | ID (`CST-001`), data, descrição, categoria, valor, quem pagou (Kaio, Duda, Felipe ou Casa Live), forma, comprovante (link), observação. Coluna "Mês" automática |
+| Parâmetros | Hora do vendedor (R$ 40), mínimo de 3 h, comissão do vendedor (2%), base dos 2% (líquido ou bruto, **a definir**), dia de vencimento (05), gestão de referência (R$ 3.000), multa (50% da gestão dos meses restantes), comissões de referência. As abas Vendedores e Comissões usam esses valores |
+| Clientes | Uma linha por cliente: tipo (revenda ou fabricante), % de comissão no teste e no contrato, gestão mensal, início do teste, início do 1º contrato, fim do contrato vigente e fase hoje (auto). Copiar do CRM quando o cliente fechar o teste |
+| Custos | ID (`CST-001`), data, descrição, categoria, valor, quem pagou (Kaio, Duda, Felipe ou Casa Live), forma, comprovante (link), observação. Coluna "Mês" automática. **Pagamento de vendedor não entra aqui** |
 | Aportes | Por pessoa: custos pagos − reembolsos = saldo a reembolsar. Subtotal "Lado Kaio (Kaio + Duda)" e % de cada lado. Linha de conferência (deve dar zero) |
 | Reembolsos | ID (`REE-001`), data, para quem, valor, origem do dinheiro |
-| Receitas | ID (`REC-001`), cliente, competência (dia 1 do mês), tipo (Fixo, Comissão, Afiliado), valor informado (fixo/afiliado), valor (comissão vem da aba Comissões), vencimento, pago em, valor pago, saldo, NF, status automático (Em aberto, Vencido, Pago, Sem vencimento, Sem valor) |
-| Comissões | Demonstrativo por live: cliente, ID e data da live, GMV bruto, cancelamentos/devoluções, GMV líquido, %, comissão. Competência automática pela data |
+| Receitas | ID (`REC-001`), cliente, competência (dia 1 do mês), tipo (**Gestão, Comissão, Afiliado, Multa**), valor informado (gestão, afiliado ou multa), valor (comissão vem da aba Comissões), vencimento, pago em, valor pago, saldo, NF, status automático |
+| Comissões | Uma linha por live: **ID da live (`CL-AAAA-NNN`, o mesmo da Agenda)**, cliente, data, GMV bruto, cancelamentos/devoluções. Calcula competência, GMV líquido, **fase** (teste ou contrato, pela data do 1º contrato), **% do cliente** (da aba Clientes) e comissão |
+| Vendedores | Uma linha por live feita por vendedor freelancer: ID da live, vendedor, horas aprovadas. Calcula cliente, data, competência, base dos 2%, fixo (R$ 40 × horas, mínimo 3 h), comissão de 2%, total, vencimento (dia 05 do mês seguinte) e status. Lives feitas pelos sócios não entram |
 | A receber | Totais em aberto, vencido e sem vencimento + lista automática ordenada por vencimento |
-| Resultado mensal | Nov/2026 a dez/2027: fixo, comissão, afiliado, receita, custos, resultado, horas de live (digitar), receita por hora, acumulado |
-| Caixa 13 semanas | Saldo de hoje (digitar), recebimentos previstos pelo vencimento, saídas previstas (digitar), saldo semana a semana |
-| Listas | Opções dos menus: categorias, quem pagou, formas de pagamento, tipos de receita, **clientes** (cadastrar o cliente aqui antes de lançar receita ou comissão) |
+| Resultado mensal | Nov/2026 a dez/2027: gestão, comissão, afiliado, multa, receita, custos, vendedores, resultado, horas de live (digitar), receita por hora, acumulado |
+| Caixa 13 semanas | Saldo de hoje (digitar), recebimentos previstos pelo vencimento, vendedores a pagar (auto), outras saídas (digitar), saldo semana a semana |
+| Listas | Opções dos menus: categorias, quem pagou, formas de pagamento, tipos de receita, tipos de cliente, vendedores de live |
+
+**Ordem para lançar uma live:** 1) cliente cadastrado em Clientes; 2) live em Comissões; 3) se teve vendedor pago, a mesma live em Vendedores; 4) no fechamento do mês, uma linha de Comissão em Receitas (o valor é somado sozinho).
 
 ## 6. Contratos (modelos a criar na pasta 05)
 1. **Acordo de teste (30 dias, só comissão)**, com estes pontos:
