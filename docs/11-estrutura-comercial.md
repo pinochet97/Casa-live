@@ -70,7 +70,10 @@ Por que 30 dias de teste: pouco tempo gera volume baixo de vendas, o que não é
 
 **[A DEFINIR] sobre o vendedor:**
 
-- Live com menos de 3 h: paga proporcional, não paga ou não acontece?
+- [DECIDIDO em 30/11/2026] **Live mais curta que o combinado** (horas da Agenda):
+  - **por culpa do vendedor** (atraso, saída antes, falta): recebe só as horas feitas, em blocos de 30 min, com 10 min de tolerância, e perde o mínimo de 3 h. Os 2% continuam. 2ª ocorrência no mês: advertência; 3ª: sai da escala daquele cliente;
+  - **sem culpa do vendedor** (internet, TikTok, estoque, pedido do cliente): recebe as horas agendadas, com mínimo de 3 h.
+  - [A VERIFICAR com advogado] Colocar a regra no contrato do freelancer. Deixar de pagar hora não trabalhada é simples; multa em dinheiro precisa de revisão.
 - [DECIDIDO em 30/11/2026] Os 2% são sobre o **GMV bruto** da live (sem descontar cancelamentos e devoluções).
 - [DECIDIDO] Fixo e comissão são pagos ao vendedor no dia 05 do mês seguinte, junto com a nossa comissão.
 - Se o cliente não pagar, o vendedor recebe mesmo assim?
