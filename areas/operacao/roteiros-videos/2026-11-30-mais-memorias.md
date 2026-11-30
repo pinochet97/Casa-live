@@ -60,24 +60,40 @@ Ritmo de referência: cerca de 2,5 palavras por segundo, falando como quem conta
 
 ## 3. Raspadinha 100 atividades (vídeo de 13 s)
 
-**Ideia central:** um pôster de raspadinha com 100 encontros para casal. Grande, para pendurar e ir raspando.
-Atenção: com 13 s, cabem no máximo umas 30 palavras. Fale sem pressa e não adicione nada.
+**Ideia central (v2):** o vídeo não vende "um pôster". Vende o fim da conversa que todo casal tem: "o que a gente faz hoje?", "sei lá, escolhe você". O vídeo é um mini mistério: a caixa fechada esconde a solução, e a revelação acontece exatamente quando o pôster sai da caixa (10,5 s).
+
+### Versão A: "o sei lá" (recomendada)
+Diálogo de casal no começo. Leia a 1ª frase com voz de cansado e a resposta com voz de desinteresse; é isso que dá graça.
 
 | Tempo | O que aparece | FALA | TELA |
 |---|---|---|---|
-| 0–2 s | Caixa comprida na mesa | "Cem encontros pra fazer a dois." | **100 encontros a dois** |
-| 2–5 s | Mão vira a caixa: "Não é só raspadinha…" | "Não é só raspadinha: são memórias que vocês criam juntos." | |
-| 5–10 s | Gira a caixa, aparece o logo, "48x33 cm" | "É um pôster grande, pra pendurar e ir raspando." | 48 × 33 cm |
-| 10–13 s | Tira o pôster, 100 quadradinhos prateados | "Cem ideias pra sair da rotina. Tá no carrinho." | 🛒 [PREÇO] |
+| 0–2,5 s | Caixa na mesa, mão pega | "— O que a gente faz hoje? — Sei lá… escolhe você." | **"Sei lá, escolhe você" 🙄** |
+| 2,5–6,5 s | Vira a caixa, aparece "Não é só raspadinha…" | "Se essa é a conversa de vocês toda semana… presta atenção." | Se é a conversa de vocês… |
+| 6,5–10,5 s | Gira a caixa, logo, mão abrindo | "Aqui dentro tem a resposta pra isso…" (baixe a voz, suspense) | 🤫 |
+| 10,5–13 s | O pôster sai: 100 quadradinhos | "Cem programas de casal. Raspou, fez. Tá no carrinho." | **100 programas de casal** · 🛒 [PREÇO] |
 
-**3 ganchos para testar:**
-1. "Cem encontros pra fazer a dois." (promessa concreta)
-2. "Vocês nunca mais vão ficar sem ideia de rolê." (dor)
-3. "Presente de Natal pra quem já tem tudo." (ocasião)
+### Versão B: mistério
+| Tempo | O que aparece | FALA | TELA |
+|---|---|---|---|
+| 0–2,5 s | Caixa na mesa | "Parece só uma caixa, né?" | Parece só uma caixa… |
+| 2,5–6,5 s | Texto da caixa | "Mas aqui dentro tem cem encontros esperando vocês." | |
+| 6,5–10,5 s | Gira, abre | "Nenhum se repete. Vocês só descobrem na hora de raspar." | |
+| 10,5–13 s | Pôster | "Raspadinha gigante de casal. Link no carrinho." | 🛒 [PREÇO] |
 
-**Recomendação:** o vídeo para justamente na parte mais gostosa. Se der, grave de 3 a 5 s de **uma moeda raspando um quadradinho** e revelando a atividade, e coloque no final com a fala: "Raspou, saiu… [atividade]. Bora?" Esse é o momento que faz as pessoas assistirem até o fim e clicarem.
+### Versão C: presente de Natal (até 24/12)
+| Tempo | O que aparece | FALA | TELA |
+|---|---|---|---|
+| 0–2,5 s | Caixa na mesa | "Presente de Natal que dura o ano inteiro." | **Presente que dura o ano todo 🎄** |
+| 2,5–6,5 s | Texto da caixa | "Não é um objeto. São cem encontros com quem você ama." | |
+| 6,5–10,5 s | Gira, abre | "Pendura na parede e, a cada semana, raspa um." | |
+| 10,5–13 s | Pôster | "Cem programas de casal. Tá no carrinho." | 🛒 [PREÇO] |
 
-**Legenda do post:** 100 ideias pra sair da rotina, uma raspadinha por vez 💛 #raspadinhadecasal #presentedenatal #casal #encontro #tiktokshop
+### Edição (vale para as 3 versões)
+- **Acelere de 4,5 s a 9 s em 1,5x** (é só a caixa girando). Sobra 1,5 s para respirar na revelação.
+- **Na hora que o pôster aparece:** um "zoom in" leve + efeito sonoro de "plim" ou "ta-dá". É o pico do vídeo.
+- **Take extra que transforma o vídeo (de 3 a 5 s):** uma moeda raspando um quadradinho em close e revelando a atividade. Entra no final, com a fala: "Hoje saiu… [atividade que aparecer]." Os vídeos de raspadinha vivem desse momento: as pessoas ficam até o fim para ver o que saiu.
+
+**Legenda do post:** Acabou o "sei lá, escolhe você" 😂 100 programas de casal, um por raspadinha. #raspadinhadecasal #presentedenatal #casal #programadecasal #tiktokshop
 
 ---
 
