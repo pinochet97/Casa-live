@@ -33,7 +33,7 @@
 |---|---|---|
 | Loja TikTok Shop aprovada, produto no carrinho | 25 | Ver a loja. Se não tiver, só entra pela rota de afiliado ou fica para depois |
 | Produto bom de demonstrar ao vivo | 20 | Visual, uso fácil de mostrar, "efeito uau" |
-| Preço de impulso e margem para oferta relâmpago | 15 | Ticket até cerca de R$ 150 e desconto possível na live |
+| Preço de impulso e margem para oferta relâmpago | 15 | Ticket até cerca de R$ 150 e desconto possível na live. A margem precisa aguentar as taxas do TikTok (abaixo de R$ 50: 10% + R$ 4 por item; a partir de R$ 50: 6% + R$ 6), o frete grátis (cerca de 6%), a comissão de afiliado e a nossa comissão. Produto abaixo de R$ 50: propor kit acima de R$ 50 |
 | Estoque e capacidade de entrega | 15 | Aguenta 100 ou mais pedidos numa live? Envia em até 2 dias? |
 | Responsividade (alguém disponível na live) | 10 | Decisor acessível |
 | Potencial de virar contrato (meta: R$ 120 mil de GMV por mês nas nossas lives) | 15 | Faturamento atual, ambição, budget |
@@ -45,7 +45,7 @@
 **Perguntas da call:**
 - O que vende melhor hoje?
 - Quanto fatura no TikTok Shop?
-- Qual é o preço mínimo que topa na live?
+- Qual é o preço mínimo que topa na live? E a margem depois das taxas do TikTok?
 - Quem fica de plantão na live?
 - Como é a logística?
 - Já fez live? Como foi?

@@ -4,7 +4,7 @@
 | Frente | O que é | Quem paga | Status |
 |---|---|---|---|
 | **Vendedor de live (host)** | Freelancer que apresenta as lives na conta da marca | Casa: R$ 40/h (mín. 3 h) + 2% do vendido na live (doc 11) | Ativo |
-| **Lojas de vendedores (nossas contas afiliadas)** | Nossas contas se afiliam aos produtos do cliente e produzem vídeos curtos em massa | Comissão de afiliado paga pelo TikTok Shop (definida pelo vendedor) | Ativo. Exige 1.000 seguidores para as permissões de comércio (ver `fatos-plataforma.md`) |
+| **Lojas de vendedores (nossas contas afiliadas)** | Nossas contas se afiliam aos produtos do cliente e produzem vídeos curtos em massa | Comissão de afiliado paga pelo TikTok Shop (definida pelo vendedor) | Ativo. Conta da Casa: **Zhiboshop**, com mais de 1.000 seguidores desde 30/11/2026. Falta confirmar as permissões de afiliado e de LIVE (ver `fatos-plataforma.md`) |
 | **Creators externos (UGC/afiliados)** | Creators que divulgam o produto do cliente | Comissão de afiliado + amostra (+ cachê opcional) | Fase 2, via Vyre |
 
 ## 2. Como o cliente atrai afiliados (configurar no Seller Center do cliente)

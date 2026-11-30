@@ -25,7 +25,7 @@
 | Contas com menos de 1.000 seguidores | **Linkshare**: link de afiliado para alguns produtos, com comissão se a compra for atribuída |
 | **Live com carrinho** | Depende de aprovação e de a função estar liberada na conta. Ser afiliado aprovado não garante todos os recursos de transmissão |
 
-**Implicação para a Casa:** a **conta da agência** (rota de afiliado) precisa chegar a 1.000 seguidores orgânicos para pedir as permissões de comércio. Até lá, usar o Linkshare e focar em vídeo curto para crescer. **Não comprar conta** (viola os termos e arrisca banimento).
+**Implicação para a Casa:** a **conta da agência** (rota de afiliado) precisa de 1.000 seguidores orgânicos para pedir as permissões de comércio. **Status em 30/11/2026: a conta da Casa, Zhiboshop, já passou de 1.000 seguidores** (informado pelos sócios). Próximo passo: pedir e confirmar as permissões de afiliado e de LIVE com carrinho. **Não comprar conta** (viola os termos e arrisca banimento).
 
 ## Regras e políticas relevantes (secundárias)
 - Atualização das diretrizes no Brasil em 13/09/2025: responsabilidade do creator nas lives, transparência de conteúdo comercial e IA.

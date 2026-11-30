@@ -102,7 +102,7 @@ Conteúdo + Meta Ads + indicação → Landing page → Cadastro do cliente → 
 1. **Conteúdo** (perfis da Casa) e **Meta Ads** levam a marca para a **landing page**.
 2. Na landing page, a marca faz o **cadastro** (o formulário "Quero live" já cai no CRM pela automação A1).
 3. **Indicação** entra pelo mesmo cadastro.
-4. O Felipe analisa o cadastro com o checklist de qualificação (nota até 100). Só entra em contato se fizer sentido para nós. Critério principal: a marca precisa ter potencial para as nossas lives gerarem R$ 120 mil de GMV por mês (cerca de R$ 5.500 por live). Abaixo disso, não é interessante. Nos primeiros clientes, enquanto não houver cases, os sócios também usam indicação e contatos próprios.
+4. O Felipe analisa o cadastro com o checklist de qualificação (nota até 100). Só entra em contato se fizer sentido para nós. Critério principal: a marca precisa ter potencial para as nossas lives gerarem R$ 120 mil de GMV por mês (cerca de R$ 5.500 por live). Abaixo disso, não é interessante. Também conferimos se a margem do produto aguenta as taxas do TikTok Shop, o frete grátis, a comissão de afiliado e a nossa comissão. Produto abaixo de R$ 50 sofre com a taxa fixa por item: nesse caso, propomos kits acima de R$ 50. Nos primeiros clientes, enquanto não houver cases, os sócios também usam indicação e contatos próprios.
 
 ## 5. Acompanhamento do cliente [DECIDIDO]
 **Todo dia de live, no grupo de WhatsApp do cliente:**

@@ -37,7 +37,7 @@ Padrão brasileiro (pt_BR, fuso de São Paulo). Nas fórmulas, o separador é `;
 | Modelo | Editar (Google Doc) | PDF |
 |---|---|---|
 | Proposta comercial para lojista | `18-E0oBI6T_1I5X9TO0NLZ9JVMjQLh_kO4SVTsuyYdj0` | `1AZAniaJpBp-hH1JH3GaMOFDdZDSfxBaV` |
-| Proposta e contrato do vendedor de live (minuta) | `1J269NPnJeX8UUeDs4T145rEMdCjBnGfCESEtrZHI1eE` | `1WBpqV0qq-mLzcTC4p98vlTu2HB4MVFfJ` |
+| Proposta e contrato do vendedor de live (minuta) | `1J269NPnJeX8UUeDs4T145rEMdCjBnGfCESEtrZHI1eE` | `1Z9B_jG5FFyD7O-GeAbifve1iIgcXAciF` |
 
 - Fonte: `proposta-lojista.html` e `contrato-vendedor.html` (estilo em `_estilo.css`). Ao mudar o modelo, gerar o PDF de novo e atualizar o Doc.
 - Campos em amarelo são preenchidos por cliente. Na proposta do lojista, a taxa `[X]%` segue o tipo de cliente: revenda 8%, fabricante 10% a 12%.
