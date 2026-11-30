@@ -56,3 +56,4 @@
 | 20/11/2026 | Claude especializado em TikTok Shop via skill `tiktok-shop` no repositório (todas as sessões usam). Fatos da plataforma verificados em 20/11/2026; conferir na Central do Vendedor antes de usar em proposta | Kaio (sessão Central) |
 | 30/11/2026 | Conta da Casa no TikTok (rota de afiliado): **Zhiboshop**, já com mais de 1.000 seguidores. Próximo passo: pedir as permissões de afiliado e de LIVE com carrinho | Sócios (sessão Comercial) |
 | 30/11/2026 | Qualificação do cliente inclui margem depois das taxas do TikTok; produto abaixo de R$ 50: propor kit acima de R$ 50. Contrato do vendedor cita os requisitos de afiliado do TikTok (cerca de 1.000 seguidores) e o Linkshare | Sócios (sessão Comercial) |
+| 30/11/2026 | **Base da multa por cancelamento do cliente: só a gestão.** Multa = 50% × R$ 3.000 × meses restantes (R$ 1.500 por mês restante). A comissão futura não entra. Redação ainda a revisar com advogado | Sócios (sessão Financeiro) |

@@ -45,7 +45,7 @@ Padrão brasileiro (pt_BR, fuso de São Paulo). Nas fórmulas, o separador é `;
 - O contrato do vendedor é **minuta**: revisar com advogado e contador. Campos ainda a definir: GMV bruto ou líquido para os 2%, pagamento se a marca atrasar, live encerrada antes de 3 h, formato da nota (MEI ou RPA).
 
 ## Pendências da área
-- [ ] Responder os itens [A DEFINIR] de `docs/11-estrutura-comercial.md` (multa, vendedor, entrega de horas).
+- [ ] Responder os itens [A DEFINIR] de `docs/11-estrutura-comercial.md` (vendedor, entrega de horas; a multa foi definida em 30/11).
 - [ ] Advogado: revisar multa e contrato do vendedor freelancer.
 - [ ] Modelo do acordo de teste e da proposta (M2) em arquivo pronto para assinatura.
 - [ ] Formulário de onboarding do cliente (Google Forms) ligado à aba Onboarding.

@@ -37,8 +37,8 @@ Por que 30 dias de teste: pouco tempo gera volume baixo de vendas, o que não é
 
 - **Cobrança:** boleto **todo dia 05**, referente à comissão do mês anterior. A gestão do contrato é paga antecipada, no início de cada mês.
 - **Inadimplência:** boleto não pago, **as lives são interrompidas imediatamente**.
-- **Multa por cancelamento do cliente:** **50% do valor dos meses restantes** do contrato.
-  - [A DEFINIR] A base: só a gestão (R$ 3.000 × meses restantes)? A comissão futura não tem como ser calculada.
+- **Multa por cancelamento do cliente:** **50% da gestão dos meses restantes** do contrato (50% × R$ 3.000 × meses restantes = R$ 1.500 por mês restante). A comissão futura não entra na conta.
+  - [DECIDIDO em 30/11/2026] A base é só a gestão.
   - [A VERIFICAR com advogado] Revisar a redação da multa (o juiz pode reduzir multa considerada excessiva, art. 413 do Código Civil).
 - **Se a Casa não entregar as horas do contrato:** o cliente pode cancelar **sem multa**.
   - Não entregar = mês com menos horas ou dias de live do que o contratado (60 h em 22 dias).

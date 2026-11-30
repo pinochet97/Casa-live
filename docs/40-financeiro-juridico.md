@@ -82,6 +82,6 @@ Convenções: texto azul = campo para digitar; texto preto = fórmula (não digi
    - acesso à conta: concedido e revogável pelo cliente, sem senha pessoal;
    - **condições do contrato** já informadas;
    - encerramento livre ao fim do teste.
-2. **Contrato de prestação de serviço (após o teste: 3 meses, depois renovações de 6):** gestão de R$ 3.000 antecipada + comissão, 60 h em 22 dias por mês, multa do cliente = 50% dos meses restantes [A VERIFICAR com advogado], cancelamento sem multa se a Casa não entregar as horas, inadimplência (interrupção imediata), reajuste.
+2. **Contrato de prestação de serviço (após o teste: 3 meses, depois renovações de 6):** gestão de R$ 3.000 antecipada + comissão, 60 h em 22 dias por mês, multa do cliente = 50% da gestão dos meses restantes (R$ 1.500 por mês restante; comissão não entra) [A VERIFICAR com advogado], cancelamento sem multa se a Casa não entregar as horas, inadimplência (interrupção imediata), reajuste.
 3. **Termo de uso de imagem** para hosts e creators externos, e contrato de prestação de serviço do vendedor de live freelancer (R$ 40/h + 2% do GMV da live).
 - **Assinatura digital** (ZapSign, Autentique ou similar, com API).
