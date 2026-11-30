@@ -58,42 +58,42 @@ Ritmo de referência: cerca de 2,5 palavras por segundo, falando como quem conta
 
 ---
 
-## 3. Raspadinha 100 atividades (vídeo de 13 s)
+## 3. Raspadinha 100 atividades (vídeo de 13 s → 15 s)
 
-**Ideia central (v2):** o vídeo não vende "um pôster". Vende o fim da conversa que todo casal tem: "o que a gente faz hoje?", "sei lá, escolhe você". O vídeo é um mini mistério: a caixa fechada esconde a solução, e a revelação acontece exatamente quando o pôster sai da caixa (10,5 s).
+**Ideia central (v3):** o vídeo fala da **rotina que esfria o relacionamento**, e o produto aparece como a saída. Os 10 primeiros segundos são o problema (a caixa girando vira o "ciclo repetitivo") e a solução aparece junto com o pôster (10,5 s).
+**Edição obrigatória:** congele o último quadro (o pôster) por **2 s**, para o vídeo ficar com 15 s e a fala final caber sem correria.
 
-### Versão A: "o sei lá" (recomendada)
-Diálogo de casal no começo. Leia a 1ª frase com voz de cansado e a resposta com voz de desinteresse; é isso que dá graça.
-
+### Versão 1: "Wi-Fi" (provocação, recomendada)
 | Tempo | O que aparece | FALA | TELA |
 |---|---|---|---|
-| 0–2,5 s | Caixa na mesa, mão pega | "— O que a gente faz hoje? — Sei lá… escolhe você." | **"Sei lá, escolhe você" 🙄** |
-| 2,5–6,5 s | Vira a caixa, aparece "Não é só raspadinha…" | "Se essa é a conversa de vocês toda semana… presta atenção." | Se é a conversa de vocês… |
-| 6,5–10,5 s | Gira a caixa, logo, mão abrindo | "Aqui dentro tem a resposta pra isso…" (baixe a voz, suspense) | 🤫 |
-| 10,5–13 s | O pôster sai: 100 quadradinhos | "Cem programas de casal. Raspou, fez. Tá no carrinho." | **100 programas de casal** · 🛒 [PREÇO] |
+| 0–2,5 s | Caixa na mesa, mão pega | "Vocês ainda namoram… ou só dividem a senha do Wi-Fi?" | **Vocês namoram ou só dividem o Wi-Fi?** |
+| 2,5–6,5 s | Vira a caixa | "Se o encontro de vocês virou mercado e série no sofá…" | encontro = mercado + série 📺 |
+| 6,5–10,5 s | Gira a caixa | "a culpa não é do amor. É da rotina." | **A culpa é da rotina** |
+| 10,5–15 s | Pôster sai (zoom + "ta-dá") e congela | "Cem programas de casal pra raspar e fazer. Começa hoje: tá no carrinho." | **100 jeitos de sair da rotina** 🛒 [PREÇO] |
 
-### Versão B: mistério
+### Versão 2: "Primeira vez"
 | Tempo | O que aparece | FALA | TELA |
 |---|---|---|---|
-| 0–2,5 s | Caixa na mesa | "Parece só uma caixa, né?" | Parece só uma caixa… |
-| 2,5–6,5 s | Texto da caixa | "Mas aqui dentro tem cem encontros esperando vocês." | |
-| 6,5–10,5 s | Gira, abre | "Nenhum se repete. Vocês só descobrem na hora de raspar." | |
-| 10,5–13 s | Pôster | "Raspadinha gigante de casal. Link no carrinho." | 🛒 [PREÇO] |
+| 0–2,5 s | Caixa na mesa | "Quando foi a última vez que vocês fizeram algo novo juntos?" | **Última vez que fizeram algo NOVO juntos?** |
+| 2,5–6,5 s | Vira a caixa | "Trabalho. Casa. Série. Celular. Dormir…" (pausa entre as palavras) | Cada palavra pisca na tela, uma por vez |
+| 6,5–10,5 s | Gira a caixa | "E repete. Todo santo dia." | **E repete.** |
+| 10,5–15 s | Pôster | "Aqui são cem programas pra quebrar esse ciclo. Raspou, fez. Tá no carrinho." | **100 primeiras vezes** 🛒 [PREÇO] |
 
-### Versão C: presente de Natal (até 24/12)
+### Versão 3: "Desafio"
 | Tempo | O que aparece | FALA | TELA |
 |---|---|---|---|
-| 0–2,5 s | Caixa na mesa | "Presente de Natal que dura o ano inteiro." | **Presente que dura o ano todo 🎄** |
-| 2,5–6,5 s | Texto da caixa | "Não é um objeto. São cem encontros com quem você ama." | |
-| 6,5–10,5 s | Gira, abre | "Pendura na parede e, a cada semana, raspa um." | |
-| 10,5–13 s | Pôster | "Cem programas de casal. Tá no carrinho." | 🛒 [PREÇO] |
+| 0–2,5 s | Caixa na mesa | "Desafio de casal: cem encontros sem repetir nenhum." | **DESAFIO: 100 encontros sem repetir** |
+| 2,5–6,5 s | Vira a caixa | "Nada de jantar no mesmo lugar ou série de novo no sofá." | ❌ mesmo restaurante ❌ mesma série |
+| 6,5–10,5 s | Gira a caixa | "Cada quadradinho esconde um programa diferente…" | 🤫 |
+| 10,5–15 s | Pôster | "e vocês só descobrem na hora de raspar. Topa? Tá no carrinho." | **Topa?** 🛒 [PREÇO] |
 
-### Edição (vale para as 3 versões)
-- **Acelere de 4,5 s a 9 s em 1,5x** (é só a caixa girando). Sobra 1,5 s para respirar na revelação.
-- **Na hora que o pôster aparece:** um "zoom in" leve + efeito sonoro de "plim" ou "ta-dá". É o pico do vídeo.
-- **Take extra que transforma o vídeo (de 3 a 5 s):** uma moeda raspando um quadradinho em close e revelando a atividade. Entra no final, com a fala: "Hoje saiu… [atividade que aparecer]." Os vídeos de raspadinha vivem desse momento: as pessoas ficam até o fim para ver o que saiu.
+### Edição (vale para as 3)
+- No trecho 2,5–10,5 s, o giro da caixa pode ficar em velocidade normal: ele "conta" a rotina. Só corte se passar dos 15 s.
+- Na revelação: zoom leve + som de "ta-dá". É o pico do vídeo.
+- Música: uma faixa calma e repetitiva até os 10 s e uma batida que **entra** na revelação. A virada da música reforça a virada da rotina.
+- **Take extra (de 3 a 5 s, recomendado):** uma moeda raspando um quadradinho em close. Entra no fim: "Hoje saiu… [atividade]."
 
-**Legenda do post:** Acabou o "sei lá, escolhe você" 😂 100 programas de casal, um por raspadinha. #raspadinhadecasal #presentedenatal #casal #programadecasal #tiktokshop
+**Legenda do post:** Rotina não acaba com namoro. Falta de novidade, sim. 100 programas pra vocês raspar e fazer juntos 💛 #saidarotina #casal #raspadinhadecasal #presentedenatal #tiktokshop
 
 ---
 
