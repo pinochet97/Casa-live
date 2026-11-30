@@ -56,6 +56,26 @@ Ritmo de referência: cerca de 2,5 palavras por segundo, falando como quem conta
 
 **Gravação extra (opcional, deixa o vídeo bem mais forte):** de 3 a 5 s de uma mão "roubando" um doce de um prato e colocando a carta no lugar. Entra no fim, no lugar dos 21–24 s.
 
+### Cartada, roteiro 2: "bagunça a rotina" (24 s)
+**Ideia central:** o dia a dia de casal é previsível, e a Cartada coloca uma disputa divertida no meio dele. Os "poderes" podem aparecer a qualquer momento, sem aviso.
+
+| Tempo | O que aparece | FALA | TELA |
+|---|---|---|---|
+| 0–3 s | Caixa na mesa, mão pega ("O jogo que acontece na vida real") | "Esse jogo transforma qualquer dia comum numa disputa de casal." | **O jogo que bagunça a rotina de vocês 😈** |
+| 3–8 s | Abre a caixa e puxa o maço | "Ele não fica na mesa. Cada um pega as suas cartas e guarda." [CONFERIR regra] | |
+| 8–16 s | Espalha as cartas | "E usa quando quiser: no jantar, no sofá, no meio do dia… sem aviso nenhum." | no jantar · no sofá · sem aviso |
+| 16–21 s | Carta "Roubo de Sobremesa" | "Tipo essa: roubo de sobremesa. A dele tá mais gostosa? Carta na mesa… e a sobremesa é sua." | **ROUBO DE SOBREMESA 😂** |
+| 21–24 s | Cartas na mesa | "Bora deixar a rotina mais divertida? Tá no carrinho." | 🛒 [PREÇO] |
+
+**3 ganchos para testar (0–3 s):**
+1. "Esse jogo transforma qualquer dia comum numa disputa de casal."
+2. "Se o relacionamento de vocês tá muito calmo… esse jogo resolve." (provocação)
+3. "Nunca mais coma a sua sobremesa em paz." (curiosidade + humor; puxa direto para a carta)
+
+**Edição:** em 16 s, quando a carta aparecer, coloque um zoom rápido e um som de "plim". Música animada e baixinha o vídeo todo.
+
+**Legenda do post:** A rotina de vocês nunca mais vai ser previsível 😈 Cartada Casais: o jogo que acontece na vida real. #jogodecasal #saidarotina #casal #presenteparanamorado #tiktokshop
+
 ---
 
 ## 3. Raspadinha 100 atividades (vídeo de 13 s → 15 s)
