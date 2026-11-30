@@ -134,7 +134,7 @@ Todo incidente vai para o registro, com a distinção entre **falha nossa** e **
 | Planilha | ID | Abas |
 |---|---|---|
 | **Casa Live — Agenda** | `1tIzQX4FwfDVxR_fIYCKfoMuPAVwyNW4jKSoSYrBuwQU` | Leia-me, Agenda, Grade semanal, Grade mensal, Amostras, Listas |
-| **Casa Live — Registro de Lives** | `1r_hgNWirrSL0AUcE8nDDMRjJt9cQz9qlTftfsgfLxn4` | Leia-me, Registro, Resumo por cliente, Resumo semanal, Hosts, Listas |
+| **Casa Live — Registro de Lives** | `1r_hgNWirrSL0AUcE8nDDMRjJt9cQz9qlTftfsgfLxn4` | Leia-me, Registro, Vídeos, Resumo por cliente, Resumo semanal, Hosts, Listas |
 
 **Como as duas conversam:**
 1. A live nasce na **Agenda** com um ID `CL-AAAA-NNN` (sequencial, nunca reaproveitado, nem de live cancelada).
@@ -152,6 +152,8 @@ Todo incidente vai para o registro, com a distinção entre **falha nossa** e **
 **Grade semanal:** escolhe-se uma data e a aba mostra a semana (segunda a domingo), por hora, com cliente / host / cenário. Serve para mandar no grupo da equipe.
 
 **Grade mensal:** calendário do mês escolhido. Cada dia lista as lives em ordem de horário (hora, cliente / host). No alto, total de lives, horas e alertas de conflito do mês.
+
+**Vídeos** (planilha Registro de Lives): uma linha por vídeo curto postado (ID `VID-001`), de afiliado na nossa conta, da conta da marca ou corte de live. Guarda gancho, ângulo, links, números do TikTok Studio e a decisão (escalar, manter, mudar o gancho, cortar). Fórmulas (auto): CTR do produto = cliques ÷ visualizações; conversão do clique = pedidos ÷ cliques; GMV por mil visualizações.
 
 **Amostras:** uma linha por amostra recebida (ID `AMO-001`): chegada, cliente, produto, SKU, quantidade, estado, foto, local no estúdio, destino (devolver, fica com a casa, usada na demonstração) e data de devolução.
 

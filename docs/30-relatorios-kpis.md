@@ -30,6 +30,8 @@
 - GMV por hora = GMV ÷ duração;
 - Semana (segunda) e Mês, para os resumos.
 
+Os **vídeos curtos** ficam na aba **Vídeos** da mesma planilha (um por linha, com CTR do produto, conversão do clique e GMV por mil visualizações).
+
 O Registro guarda o **GMV bruto** do painel. GMV líquido e comissão ficam na planilha Financeiro, aba Comissões, ligados pelo ID da live.
 
 ## 3. Relatório da live (D+1) — modelo

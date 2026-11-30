@@ -123,6 +123,18 @@ No **Registro de Lives**:
 ☐ Feito.
 ✅ **Deu certo quando** cada caixa etiquetada no estúdio tem a sua linha na aba Amostras.
 
+## Tarefa 9 — Registrar um vídeo postado (2 min por vídeo)
+1. Abra **Casa Live — Registro de Lives** → aba **Vídeos** → primeira linha vazia.
+2. **ID do vídeo**: VID-001, VID-002…, em sequência.
+3. Preencha **Data de postagem**, **Cliente** (setinha), **Produto**, **Conta (@)** (ex.: @zhiboshop) e **Tipo de vídeo** (setinha: Afiliado na nossa conta, Conta da marca ou Corte de live).
+4. Em **Gancho**, escreva a primeira frase do vídeo ou o texto que aparece na tela no começo.
+5. Cole o **Link do vídeo no TikTok** (no vídeo: Compartilhar → Copiar link) e o **Arquivo no Drive** (botão direito no arquivo → Compartilhar → Copiar link).
+6. **2 a 3 dias depois de postar**, abra o TikTok Studio → o vídeo → Análises, e copie: visualizações, retenção nos 3 s (se aparecer), curtidas, comentários, compartilhamentos, cliques no produto, pedidos e GMV. Em **Data da extração**, a data de hoje.
+7. Em **Decisão**, escolha: Escalar (vendeu ou teve muitos cliques), Manter, Mudar o gancho (pouca gente assistiu os primeiros segundos) ou Cortar.
+
+☐ Primeiro vídeo registrado.
+✅ **Deu certo quando** as colunas **CTR do produto (auto)**, **Conversão do clique (auto)** e **GMV por mil visualizações (auto)** se preencheram sozinhas.
+
 ---
 
 ### Se algo der errado
