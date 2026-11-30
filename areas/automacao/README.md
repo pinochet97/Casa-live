@@ -40,6 +40,14 @@ areas/automacao/
 └── scripts/juntar-apps-script.sh  (gera o arquivo único)
 ```
 
+## TikTok: usar a skill `tiktok-shop`
+Tudo o que envolver TikTok nesta área usa a skill `.claude/skills/tiktok-shop/` (decisão do Kaio, 30/11/2026):
+- **A5 (relatório D+1) e A6 (semanal):** o texto que o Claude gera segue o "Diagnóstico de live" de `referencias/modelos.md` (seção 3) e a tabela sintoma → causa → ação de `referencias/live.md` (seção 8). Métricas e glossário (GMV, GPM, CTR, CO) vêm de `referencias/fatos-plataforma.md`.
+- **Compliance:** qualquer texto automático que vá para o cliente ou para a live passa pelas regras de `referencias/compliance.md`.
+- **Números da plataforma** (taxas, requisitos): só os de `fatos-plataforma.md`, com a data da verificação. Se tiverem mais de 60 dias, avisar.
+- **Aprendizados:** quando um relatório automático mostrar uma lição com números, ela vai para `referencias/aprendizados.md`.
+- **A10 (dados da loja):** a skill não confirma o acesso à TikTok Shop Open API no Brasil, então o item segue [A VERIFICAR]. O conector "TikTok for Business" disponível nas sessões é de **anúncios** (Ads Manager, Business Center, catálogo), não de pedidos da loja. Ele serve para relatórios de anúncios, não substitui a A10.
+
 ## Regras de código
 - **Colunas pelo nome do cabeçalho, nunca pela letra.** Se outra área renomear um cabeçalho usado, o script para e registra o erro no Log, em vez de gravar na coluna errada.
 - **Nunca escrever nas colunas "(auto)"** das planilhas das outras áreas: elas são fórmulas.
