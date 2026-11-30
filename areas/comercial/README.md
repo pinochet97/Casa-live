@@ -36,7 +36,7 @@ Padrão brasileiro (pt_BR, fuso de São Paulo). Nas fórmulas, o separador é `;
 ## Modelos (pasta `areas/comercial/modelos/` e Drive, pasta 02)
 | Modelo | Editar (Google Doc) | PDF |
 |---|---|---|
-| Proposta comercial para lojista | `18-E0oBI6T_1I5X9TO0NLZ9JVMjQLh_kO4SVTsuyYdj0` | `1AZAniaJpBp-hH1JH3GaMOFDdZDSfxBaV` |
+| Proposta comercial para lojista | `18-E0oBI6T_1I5X9TO0NLZ9JVMjQLh_kO4SVTsuyYdj0` | `1j17KmHBTEe9-usWHmW_7GEJ7aKXUzpsU` |
 | Proposta e contrato do vendedor de live (minuta) | `1J269NPnJeX8UUeDs4T145rEMdCjBnGfCESEtrZHI1eE` | `1Z9B_jG5FFyD7O-GeAbifve1iIgcXAciF` |
 
 - Fonte: `proposta-lojista.html` e `contrato-vendedor.html` (estilo em `_estilo.css`). Ao mudar o modelo, gerar o PDF de novo e atualizar o Doc.

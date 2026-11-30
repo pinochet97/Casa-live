@@ -59,7 +59,7 @@ Convenções: texto azul = campo para digitar; texto preto = fórmula (não digi
 | Aba | Conteúdo |
 |---|---|
 | Leia-me | Legenda, descrição das abas e regras de preenchimento |
-| Parâmetros | Hora do vendedor (R$ 40), mínimo de 3 h, comissão do vendedor (2%), base dos 2% (líquido ou bruto, **a definir**), dia de vencimento (05), gestão de referência (R$ 3.000), multa (50% da gestão dos meses restantes), comissões de referência. As abas Vendedores e Comissões usam esses valores |
+| Parâmetros | Hora do vendedor (R$ 40), mínimo de 3 h, comissão do vendedor (2%), base dos 2% (**GMV bruto**, decisão de 30/11/2026), dia de vencimento (05), gestão de referência (R$ 3.000), multa (50% da gestão dos meses restantes), comissões de referência. As abas Vendedores e Comissões usam esses valores |
 | Clientes | Uma linha por cliente: tipo (revenda ou fabricante), % de comissão no teste e no contrato, gestão mensal, início do teste, início do 1º contrato, fim do contrato vigente e fase hoje (auto). Copiar do CRM quando o cliente fechar o teste |
 | Custos | ID (`CST-001`), data, descrição, categoria, valor, quem pagou (Kaio, Duda, Felipe ou Casa Live), forma, comprovante (link), observação. Coluna "Mês" automática. **Pagamento de vendedor não entra aqui** |
 | Aportes | Por pessoa: custos pagos − reembolsos = saldo a reembolsar. Subtotal "Lado Kaio (Kaio + Duda)" e % de cada lado. Linha de conferência (deve dar zero) |

@@ -71,7 +71,7 @@ Por que 30 dias de teste: pouco tempo gera volume baixo de vendas, o que não é
 **[A DEFINIR] sobre o vendedor:**
 
 - Live com menos de 3 h: paga proporcional, não paga ou não acontece?
-- Os 2% são sobre o GMV bruto ou líquido da live (descontando cancelamentos e devoluções, como na cobrança do cliente)? Sugestão: líquido, igual ao cliente.
+- [DECIDIDO em 30/11/2026] Os 2% são sobre o **GMV bruto** da live (sem descontar cancelamentos e devoluções).
 - [DECIDIDO] Fixo e comissão são pagos ao vendedor no dia 05 do mês seguinte, junto com a nossa comissão.
 - Se o cliente não pagar, o vendedor recebe mesmo assim?
 - [A VERIFICAR com contador e advogado] Formato do freelancer (MEI com nota, RPA) e contrato de prestação de serviço, para não virar vínculo trabalhista.
